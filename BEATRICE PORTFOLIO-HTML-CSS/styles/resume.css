@@ -1,0 +1,90 @@
+/* Basic Reset and Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding/border don't affect width calculations */
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f4;
+    color: #212120;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px; /* Max width of the resume container */
+    margin: 20px auto; /* Centers the container on the page */
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Typography Styling */
+h1, h2, h3 {
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #212120;
+    font-size: 2.5rem;
+}
+
+h2 {
+    border-bottom: 2px solid #212120;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    color: #212120;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #212120;
+}
+
+.title, .company, .school {
+    font-style: italic;
+    color: #212120;
+    margin-bottom: 10px;
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none; /* Remove default bullet points for clean look */
+    margin-left: 0;
+}
+
+ul li {
+    margin-bottom: 5px;
+}
+
+/* Links and Icons */
+a {
+    color: #212120;
+    text-decoration: none; /* Remove default underline */
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.fa {
+    margin-right: 8px;
+    color: #f7f8f9;
+}
+
+/* Responsiveness (Example Media Query) */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
